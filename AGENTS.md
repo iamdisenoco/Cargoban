@@ -9,6 +9,10 @@ Se escribe en español. Cada error que Jon corrige se anota aquí una vez como r
 - La comunicación entre sesiones va por `ESTADO.md` y este archivo, no por chat.
 - Nada se declara hecho sin verlo funcionar. Si no se pudo probar, se dice con esas palabras.
 - Sin autorización expresa de Jon no se gastan créditos externos ni se toca producción.
+- Publicación (Jon, 30/11: «hagámoslo con todos»): cada cambio que Jon pide se prueba
+  (`npm run build`, `npm run check`, Chromium en escritorio y móvil) y se publica sin pedirle
+  el «únelo»: PR contra `main`, se une, y se revisa en el sitio de Cloudflare ya publicado.
+  Esto no cubre gastos, el dominio ni cambios que Jon no pidió: esos se consultan.
 
 ## Acceso admin
 - Usuario admin de la app: `jon@iaconlala.com`.
