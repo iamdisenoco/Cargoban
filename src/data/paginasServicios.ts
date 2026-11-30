@@ -24,6 +24,11 @@ export const paginasServicios = [
     // Foto de la bodega de Cargoban (Jon, 30/11, DJI_20260729092711_0023).
     foto: '/fotos/servicio-bodegaje.webp',
     alt: { es: 'Bodega de Cargoban con montacargas y palés listos para almacenar', en: 'Cargoban warehouse with a forklift and pallets ready for storage' },
+    // Foto bajo el texto de «Qué incluye» (Jon, 30/11, Cargoban Sta Marta_238).
+    fotoIncluye: {
+      src: '/fotos/servicio-bodegaje-camion.webp',
+      alt: { es: 'Operario de Cargoban acomodando un palé de cajas dentro de un camión', en: 'Cargoban worker positioning a pallet of boxes inside a truck' },
+    },
   },
   {
     numero: '04',
@@ -37,7 +42,13 @@ export const paginasServicios = [
     foto: '/fotos/nosotros-planilla.webp',
     alt: { es: 'Operarios de Cargoban revisando una planilla junto a un contenedor', en: 'Cargoban crew reviewing a checklist next to a container' },
   },
-] as const;
+] as {
+  numero: string;
+  ruta: Record<Idioma, string>;
+  foto: string;
+  alt: Record<Idioma, string>;
+  fotoIncluye?: { src: string; alt: Record<Idioma, string> };
+}[];
 
 const carpeta: Record<Idioma, string> = { es: '/servicios/', en: '/en/services/' };
 
