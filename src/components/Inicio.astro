@@ -236,15 +236,28 @@ const fotosNosotros = [
       <Titular texto={introFundacion.titular[idioma]} class="max-w-[24ch] text-white" style="font-size:var(--text-seccion)" />
 
       <div class="mt-14 grid gap-12 lg:mt-20 lg:grid-cols-12 lg:gap-x-20">
-        <figure class="foto-abre aspect-square max-h-[85svh] overflow-hidden rounded-2xl lg:col-span-5">
-          <img
-            src="/fotos/fundacion-nina.webp"
-            alt={t('Niña de una comunidad acompañada por la Fundación Cargoban', 'Girl from a community supported by the Cargoban Foundation')}
-            class="size-full object-cover"
-            loading="lazy"
-            decoding="async"
-          />
-        </figure>
+        <!-- Dos fotos en columna: la segunda llena el espacio junto al texto largo (Jon, 30/11).
+             En el teléfono solo va la primera, para no alargar la sección. -->
+        <div class="flex flex-col gap-6 lg:col-span-5">
+          <figure class="foto-abre aspect-square max-h-[85svh] overflow-hidden rounded-2xl">
+            <img
+              src="/fotos/fundacion-nina.webp"
+              alt={t('Niña de una comunidad acompañada por la Fundación Cargoban', 'Girl from a community supported by the Cargoban Foundation')}
+              class="size-full object-cover"
+              loading="lazy"
+              decoding="async"
+            />
+          </figure>
+          <figure class="foto-abre hidden aspect-[4/3] overflow-hidden rounded-2xl lg:block">
+            <img
+              src="/fotos/fundacion-ninos.webp"
+              alt={t('Dos niños sonriendo en una comunidad acompañada por la Fundación Cargoban', 'Two children smiling in a community supported by the Cargoban Foundation')}
+              class="size-full object-cover object-[50%_35%]"
+              loading="lazy"
+              decoding="async"
+            />
+          </figure>
+        </div>
 
         <div class="lg:col-span-7 lg:self-center">
           <p class="revelar font-display font-medium text-white" style="font-size:clamp(1.25rem, 1rem + 0.9vw, 1.75rem);line-height:1.3;letter-spacing:-0.015em">
