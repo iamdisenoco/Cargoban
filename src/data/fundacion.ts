@@ -174,8 +174,9 @@ export const lineasFundacion: {
       es: 'Mural de un perezoso en una casa de la región',
       en: 'Mural of a sloth on a house in the region',
     },
-    foto2: '/fotos/fundacion-comunidad-2.webp',
-    alt2: { es: 'Casa de la región con un mural de un jaguar', en: 'House in the region with a jaguar mural' },
+    // Foto elegida por Jon (30/11, PHOTO-2026-04-29-12-41-22 3): estudiante en el aula, en vez del mural.
+    foto2: '/fotos/fundacion-comunidad-3.webp',
+    alt2: { es: 'Estudiante sonriendo en su pupitre en una escuela rural', en: 'Student smiling at her desk in a rural school' },
     parrafos: {
       es: [
         'Trabajamos por comunidades con mejores condiciones para el bienestar, la integración y el desarrollo de sus habitantes.',
