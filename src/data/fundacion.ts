@@ -62,13 +62,11 @@ export const lineasFundacion: {
       es: 'Construimos oportunidades a través de una educación de calidad.',
       en: 'We build opportunities through quality education.',
     },
-    foto: '/fotos/fundacion-nina.webp',
-    alt: {
-      es: 'Niña de una comunidad acompañada por la Fundación Cargoban',
-      en: 'Girl from a community supported by the Cargoban Foundation',
-    },
-    foto2: '/fotos/fundacion-educacion-2.webp',
-    alt2: { es: 'Niña aprendiendo a usar un computador en un aula', en: 'Girl learning to use a computer in a classroom' },
+    // Foto elegida por Jon (30/11, IMG_2912): no repite la foto grande de la sección.
+    foto: '/fotos/fundacion-educacion-2.webp',
+    alt: { es: 'Niña aprendiendo a usar un computador en un aula', en: 'Girl learning to use a computer in a classroom' },
+    foto2: '/fotos/fundacion-educacion-3.webp',
+    alt2: { es: 'Niña sonriendo en una comunidad acompañada por la Fundación Cargoban', en: 'Girl smiling in a community supported by the Cargoban Foundation' },
     parrafos: {
       es: [
         'La educación es uno de los pilares fundamentales de la Fundación Cargoban y una herramienta esencial para transformar vidas y construir un mejor futuro.',
