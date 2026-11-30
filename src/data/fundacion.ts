@@ -50,6 +50,9 @@ export const lineasFundacion: {
   lema: Texto;
   foto: string;
   alt: Texto;
+  /** Segunda foto, en la parte blanca de la página de la línea (Jon, 30/11). PROVISIONAL. */
+  foto2: string;
+  alt2: Texto;
   parrafos: Record<Idioma, string[]>;
 }[] = [
   {
@@ -64,6 +67,8 @@ export const lineasFundacion: {
       es: 'Niña de una comunidad acompañada por la Fundación Cargoban',
       en: 'Girl from a community supported by the Cargoban Foundation',
     },
+    foto2: '/fotos/fundacion-educacion-2.webp',
+    alt2: { es: 'Niña aprendiendo a usar un computador en un aula', en: 'Girl learning to use a computer in a classroom' },
     parrafos: {
       es: [
         'La educación es uno de los pilares fundamentales de la Fundación Cargoban y una herramienta esencial para transformar vidas y construir un mejor futuro.',
@@ -88,6 +93,8 @@ export const lineasFundacion: {
     },
     foto: '/fotos/fundacion-sonrisa.webp',
     alt: { es: 'Niña sonriendo junto a su familia', en: 'Girl smiling with her family' },
+    foto2: '/fotos/fundacion-deporte-2.webp',
+    alt2: { es: 'Grupo de jóvenes en una presentación de danza', en: 'Group of young people at a dance performance' },
     parrafos: {
       es: [
         'Creemos en el deporte y la recreación como herramientas fundamentales para la formación integral, la promoción de hábitos saludables y la construcción de comunidades más unidas.',
@@ -110,6 +117,8 @@ export const lineasFundacion: {
     },
     foto: '/fotos/fundacion-pintura.webp',
     alt: { es: 'Joven pintando en un taller de arte', en: 'Young person painting at an art workshop' },
+    foto2: '/fotos/fundacion-cultura-2.webp',
+    alt2: { es: 'Artista pintando un mural comunitario', en: 'Artist painting a community mural' },
     parrafos: {
       es: [
         'Reconocemos en la cultura y el arte una oportunidad para preservar las tradiciones, fortalecer la identidad y promover el sentido de pertenencia de las comunidades del Urabá antioqueño.',
@@ -137,6 +146,8 @@ export const lineasFundacion: {
       es: 'Mujer sonriendo durante un taller de la fundación',
       en: 'Woman smiling during a foundation workshop',
     },
+    foto2: '/fotos/fundacion-emprendimiento-2.webp',
+    alt2: { es: 'Mujer elaborando manualidades en un taller', en: 'Woman making crafts at a workshop' },
     parrafos: {
       es: [
         'Creemos en el emprendimiento como una herramienta para promover la autonomía económica, fortalecer las capacidades locales y contribuir al bienestar de las familias.',
@@ -164,6 +175,8 @@ export const lineasFundacion: {
       es: 'Mural de un perezoso en una casa de la región',
       en: 'Mural of a sloth on a house in the region',
     },
+    foto2: '/fotos/fundacion-comunidad-2.webp',
+    alt2: { es: 'Casa de la región con un mural de un jaguar', en: 'House in the region with a jaguar mural' },
     parrafos: {
       es: [
         'Trabajamos por comunidades con mejores condiciones para el bienestar, la integración y el desarrollo de sus habitantes.',
