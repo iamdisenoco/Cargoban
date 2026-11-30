@@ -80,13 +80,15 @@ const nuevaPestana = t('(se abre en una pestaña nueva)', '(opens in a new tab)'
   </section>
 
   <section class="bg-white py-24 text-ink lg:py-32">
-    <div class="contenedor grid gap-14 lg:grid-cols-12 lg:gap-x-20">
-      <div class="lg:col-span-5">
-        <Titular texto={t('Qué *incluye*', 'What it *includes*')} class="text-navy" style="font-size:var(--text-seccion)" />
-        <p class="revelar mt-8 max-w-md font-display font-semibold text-navy" style="font-size:var(--text-subtitulo);line-height:1.25;letter-spacing:-0.02em">
-          {servicio.detalle}
-        </p>
-      </div>
+    <!-- Titular a lo ancho y el texto en tamaño de párrafo junto a la lista: en letra de
+         subtítulo dentro de la columna angosta quedaba partido en nueve renglones (Jon, 30/11). -->
+    <div class="contenedor">
+      <Titular texto={t('Qué *incluye*', 'What it *includes*')} class="text-navy" style="font-size:var(--text-seccion)" />
+    </div>
+    <div class="contenedor mt-12 grid gap-12 lg:mt-16 lg:grid-cols-12 lg:gap-x-20">
+      <p class="revelar max-w-md font-medium text-navy lg:col-span-5" style="font-size:var(--text-cuerpo-lg);line-height:1.55">
+        {servicio.detalle}
+      </p>
       <ol class="grid content-start gap-x-10 sm:grid-cols-2 lg:col-span-7">
         {servicio.items.map((item, i) => (
           <li class="revelar flex items-baseline gap-4 border-t border-ink/15 py-6">
