@@ -136,9 +136,25 @@ export const servicios = [
     titulo: 'Almacenamiento y bodegaje',
     resumen: 'Bodegaje de carga en Urabá.',
     detalle:
-      'Espacio para guardar la carga, incluida la nacionalizada, con control de inventario y seguimiento de cada movimiento.',
-    items: ['Bodegaje de carga', 'Carga nacionalizada', 'Control de inventario', 'Trazabilidad de movimientos'],
-    provisional: true,
+      'Guardamos, preparamos y movemos la carga bajo cubierta o en patio, con inventario, control y trazabilidad en cada etapa, desde la recepción hasta el despacho.',
+    // Lista del brochure de Cargoban, lámina de bodegaje (Jon, 30/11).
+    items: [
+      'Almacenamiento bajo cubierta',
+      'Crossdocking de carga',
+      'Consolidación de carga',
+      'Desconsolidación de carga',
+      'Packing de carga',
+      'Picking de carga',
+      'Etiquetado de carga',
+      'Paletizado de carga',
+      'Inventario de carga',
+      'Transporte de carga',
+      'Almacenamiento en patio',
+      'Suministro de insumos',
+      'Pesaje de carga',
+      'Carrozado/carpado y descarrozado/descarpado',
+    ],
+    provisional: false,
   },
   {
     numero: '04',
