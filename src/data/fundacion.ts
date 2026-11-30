@@ -115,8 +115,9 @@ export const lineasFundacion: {
     },
     foto: '/fotos/fundacion-pintura.webp',
     alt: { es: 'Joven pintando en un taller de arte', en: 'Young person painting at an art workshop' },
-    foto2: '/fotos/fundacion-cultura-2.webp',
-    alt2: { es: 'Artista pintando un mural comunitario', en: 'Artist painting a community mural' },
+    // Foto elegida por Jon (30/11, DSC_6418-2): presentación de danza, en vez del mural.
+    foto2: '/fotos/fundacion-cultura-3.webp',
+    alt2: { es: 'Integrante de Cargoban ajusta el collar de una joven con traje típico antes de bailar', en: 'A Cargoban team member adjusts the necklace of a young dancer in traditional dress' },
     parrafos: {
       es: [
         'Reconocemos en la cultura y el arte una oportunidad para preservar las tradiciones, fortalecer la identidad y promover el sentido de pertenencia de las comunidades del Urabá antioqueño.',
