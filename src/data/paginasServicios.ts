@@ -21,8 +21,9 @@ export const paginasServicios = [
   {
     numero: '03',
     ruta: { es: 'almacenamiento-y-bodegaje', en: 'storage-and-warehousing' },
-    foto: '/fotos/nosotros-montacargas.webp',
-    alt: { es: 'Operario de Cargoban moviendo un palé de banano con montacargas', en: 'Cargoban operator moving a pallet of bananas with a forklift' },
+    // Foto de la bodega de Cargoban (Jon, 30/11, DJI_20260729092711_0023).
+    foto: '/fotos/servicio-bodegaje.webp',
+    alt: { es: 'Bodega de Cargoban con montacargas y palés listos para almacenar', en: 'Cargoban warehouse with a forklift and pallets ready for storage' },
   },
   {
     numero: '04',
